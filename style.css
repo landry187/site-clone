@@ -1,0 +1,562 @@
+
+
+
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+/* entete debut */
+
+.entete{
+    display: flex;
+    
+    justify-content: space-between;
+    gap: 70px;
+    align-items: center;
+    
+    background: white;
+    height: 90px;
+    margin-bottom: 15px;
+    width: 100%;
+    position: fixed;
+
+
+
+    
+    
+    
+}
+
+/* la partie en haut a gauche */
+
+.bares{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    
+}
+.bares img{
+    width: 50px;
+    height: 40px;
+}
+.bares ul  {
+    display: flex;
+    font-size: 15px;
+    list-style: none;
+    margin-left: 2px;
+    gap: 20px;
+
+
+}
+.bares ul a  {
+    text-transform: capitalize;
+    color: black;
+    text-decoration: none;
+    position: relative;
+
+}
+/*poour l,animation du texte */
+.bares ul a::after{
+    position: absolute;
+    left: 0;
+    content: "";
+    
+    bottom: -5px;
+width: 0%;
+background: #f7a800;
+height: 2px;
+transition: 0.3s ease-out;
+}
+.bares ul a:hover::after{
+    width: 100%;
+
+}
+
+/* la partie en haut au centre (le logo burger) */
+.logo img{
+    width: 150px;
+    height: 120px;
+}
+ /* la partie en haut a droite */
+
+
+ .droite{
+display: flex;
+justify-content: space-between;
+gap: 30px;
+ }
+ .localisation{
+   display: flex;
+justify-content: space-between;
+gap: 30px; 
+ }
+ .localisation img{
+   width: 50px;
+height: 40px; 
+ }
+
+.droitefont img{
+width: 30px;
+height: 20px;
+}
+.droitefont{
+    display: flex;
+    justify-content: space-between;
+    gap: 0px;
+
+}
+.btn{
+    width: 200px;
+    height: 35px;
+    border-radius: 20px;
+    background-color:rgb(185, 47, 47);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(185, 47, 47);
+    
+
+}
+.btn:hover{
+    animation: pulse 0.6s ease-in-out infinite;
+}
+/*annimation du logo king pour la petite fenetre qui apparait*/
+#king{
+    cursor: pointer;
+}
+.kingkong {
+    position: relative;
+}
+.connecter{
+    display: none;
+    right: -80px;
+    background: white;
+    width: 250px;
+    height: 150px;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    position: absolute;
+    z-index: 999;
+    top: 100%;
+
+}
+.connecter.active {
+    display: block;
+}
+.connecter p{
+    white-space: nowrap;
+}
+.btnking{
+    border-radius: 12px;
+    background: #f7a800;
+    text-align: center;
+    color: white;
+     height: 30px;
+     border: none;
+     transition: 0.1s;
+     }
+     @keyframes pulse {
+        0%{transform:scale(1);}
+        5%{transform:scale(1.1);}
+        100%{transform:scale(1);}
+     }
+     
+
+
+.btnking:hover{
+    animation: pulse 0.6s ease-in-out infinite;
+}
+
+
+.deuxieme{
+    border-radius: 12px;
+    background: white;
+    height: 30px;
+    
+    
+    border-color: black;
+    
+}
+.deuxieme:hover{
+    animation: pulse 0.6s ease-in-out infinite;
+}
+.deuxieme a {
+    text-align: center;
+    color: #f7a800; 
+    text-decoration: none;
+}
+/*entete fin */
+
+
+/*le corps du site */
+/* le fond et le bouton */
+.hero {
+    background-image: url(images/img1.webp);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    
+   
+}
+.milieu {
+    margin-top: 450px;
+    border-radius: 20px;
+    color: white;
+    background-color:rgb(185, 47, 47);
+    height: 40px;
+    border: 1px solid rgb(185, 47, 47);
+}
+.milieu:hover{animation: pulse 0.6s ease-in-out infinite;}
+
+
+/*la partie chaud bouillant et ses images*/
+.chaud{
+    background-color: white;
+}
+ .chaud h1,p{
+    text-align: center;
+    margin: 10px;
+    padding: 5px;
+    
+ }
+ .premier {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    margin: 10px;
+    padding: 5px;
+    
+
+ }
+ .premier img{
+    width: 270px;
+    height: 160px;
+    border-radius: 15px;
+ }
+ .premier img:hover{animation: pulse 0.6s ease-in-out infinite;}
+
+
+
+
+ .noir{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    height: 400px;
+
+ }
+ .rejoindre{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+ }
+
+ .rejoins{
+    text-align: center;
+    background: #f7a800;
+    color:white;
+    border-radius: 15px;
+    width: 150px;
+    height: 40px;
+    white-space: nowrap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+ }
+ .rejoins:hover{
+    animation: pulse 0.6s ease-in-out infinite;
+ }
+ .avantages{
+    background: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+
+ }
+.rejoint{
+     text-align: center;
+    background: #f7a800;
+    color:white;
+    border-radius: 15px;
+    width: 300px;
+    height: 40px;
+    white-space: nowrap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+.rejoint:hover{
+    animation: pulse 0.6s ease-in-out infinite;
+}
+/* la partie des burgers */
+.une {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px;
+    padding: 5px;
+    
+}
+
+
+.une img{
+    width: 60px;
+    height: 40px;
+}
+
+
+.bouf{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    margin: 10px;
+    padding: 5px;
+    
+   
+}
+.bouf img{
+    width: 200px;
+    height: 150px;
+}
+.bouf img:hover{
+    animation: pulse 0.6s ease-in-out infinite;
+}
+.king{
+    background-color: bisque;
+    border-radius: 15px;
+     width: 250px;
+     display: block;
+     align-items: center;
+   
+     text-align: center;
+}
+.fusion{
+     background: bisque;
+    border-radius: 15px;
+     width: 200px;
+    
+    text-align: center;
+}
+.chicken{
+     background-color: bisque;
+    border-radius: 15px;
+     width: 200px;
+      text-align: center;
+      height: 180px;
+    
+}
+.double{
+     background-color: bisque;
+    border-radius: 15px;
+     width: 200px;
+      text-align: center;
+       height: 180px;
+    
+}
+/* le pieds de page */
+
+
+.pied {
+    background: black;
+    color: white;
+    height: 400px;
+
+     
+}
+
+.qui{
+    
+     
+    height: 40px;
+    display: flex;
+    align-items: center;
+    
+}
+ h4{
+    
+    font-size: 15px;
+    margin-left: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    
+    padding: 10px;
+    
+}
+.page{
+    display: flex;
+    gap: 20px;
+     margin-left: 50px;
+     
+    padding: 5px;
+
+}
+.page img{
+    width: 30px;
+    height: 20px;
+}
+.app{
+    display: flex;
+    gap: 10px;
+    margin-left: 50px;
+    padding: 5px;
+}
+.app img{
+    width: 90px;
+    height: 40px;
+}
+.fin {
+    background: black;
+    border: 1px solid white;
+}
+.finir {
+    background: black;
+    border: 1px solid white;
+}
+hr{
+    border: none;
+    border-top: 3px solid #555;
+    margin: 10px 55px 10px 55px;
+    padding: 10px;
+    
+    
+    
+
+    
+}
+.avant {
+    margin: 10px 55px 10px 55px;
+    display: flex;
+    gap: 50px;
+
+}
+.k1 a{
+color: white;
+font-family: 'Courier New', Courier, monospace;
+font-size: 12px;
+display: block;
+vertical-align: top;
+white-space: nowrap;
+text-decoration: none; 
+}
+.k1 a:hover{
+    
+    animation: pulse 0.6s ease-in-out infinite;
+
+}
+.k1 h5{
+  font-size: 16px;
+   white-space: nowrap; 
+
+}
+.mention{
+    white-space: nowrap;
+    text-align: center;
+}
+.copyright{
+    font-size: 10px;
+    opacity: 0.6;
+    text-align: center;
+}
+
+/*@media(max-width :768px){
+    .entete{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0;
+        height: auto;
+        padding: 10px;
+
+
+    }
+    .bares ul {
+        display: none;
+    }
+    .droite a {
+        display: none;
+    }
+    .logo img{
+        width: 50px;
+    }
+    .hero{
+        width: 50%;
+        overflow: hidden;
+    }
+    .hero img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+
+    }
+    
+}*/
+
+@media screen and (max-width: 768px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .entete{
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .bares{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+    }
+
+    section{
+        padding: 20px;
+    }
+
+    .noir{
+        flex-direction: column;
+    }
+
+    button{
+        width: 100%;
+    }
+
+}
